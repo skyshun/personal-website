@@ -1,0 +1,11 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+dist
+node_modules
+tests
+*.log
+.DS_Store
+Thumbs.db

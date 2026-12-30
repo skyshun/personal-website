@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#09090B" />
+  <circle cx="980" cy="140" r="280" fill="url(#glow1)" opacity="0.28" />
+  <circle cx="200" cy="540" r="240" fill="url(#glow2)" opacity="0.22" />
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#111114" stroke="rgba(255,255,255,0.1)" stroke-width="2" />
+  <rect x="116" y="124" width="320" height="42" rx="21" fill="rgba(59,130,246,0.14)" stroke="rgba(59,130,246,0.4)" />
+  <text x="142" y="151" fill="#93C5FD" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600">AI Full-Stack Engineer · skyshun</text>
+  <text x="116" y="255" fill="#F4F4F5" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="700">Building Production</text>
+  <text x="116" y="328" fill="#F4F4F5" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="700">AI-Native Systems.</text>
+  <text x="116" y="398" fill="#A1A1AA" font-family="system-ui, -apple-system, sans-serif" font-size="24">10+ Years Full-Stack · Forma AI · Server Center · PHP / Go / Python / TypeScript</text>
+  <rect x="116" y="454" width="166" height="46" rx="12" fill="#18181B" stroke="rgba(255,255,255,0.12)" />
+  <text x="144" y="484" fill="#F4F4F5" font-family="ui-monospace, monospace" font-size="20">Forma AI</text>
+  <rect x="300" y="454" width="214" height="46" rx="12" fill="#18181B" stroke="rgba(255,255,255,0.12)" />
+  <text x="328" y="484" fill="#F4F4F5" font-family="ui-monospace, monospace" font-size="20">Server Center</text>
+  <rect x="532" y="454" width="248" height="46" rx="12" fill="#18181B" stroke="rgba(255,255,255,0.12)" />
+  <text x="560" y="484" fill="#F4F4F5" font-family="ui-monospace, monospace" font-size="20">AI Project Specs</text>
+  <defs>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 140) rotate(90) scale(280)">
+      <stop stop-color="#8B5CF6" />
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 540) rotate(90) scale(240)">
+      <stop stop-color="#06B6D4" />
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+</svg>

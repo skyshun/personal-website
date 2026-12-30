@@ -1,0 +1,16 @@
+{
+  "name": "skyshun-personal-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "skyshun personal website — Semantic HTML5 + Modern CSS3 + Vanilla JS + Zero-dependency Node.js server for Google Cloud Run",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node server/index.mjs",
+    "dev": "node scripts/build.mjs && node server/index.mjs",
+    "test": "node scripts/build.mjs && node --test tests/*.test.mjs"
+  }
+}

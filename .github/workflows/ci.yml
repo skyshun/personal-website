@@ -1,0 +1,22 @@
+name: CI Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build static HTML5 site & run test suite
+        run: npm test
+      - name: Verify production Docker image builds cleanly
+        run: docker build --build-arg SITE_URL=https://skyshun-website.run.app -t skyshun-personal-website:ci .

@@ -1,0 +1,46 @@
+name: Deploy to Google Cloud Run
+
+on:
+  workflow_dispatch:
+    inputs:
+      site_url:
+        description: "Canonical public URL (e.g. https://skyshun-website-xxx.asia-east1.run.app)"
+        required: false
+        default: "https://skyshun-website.run.app"
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      GCP_REGION: asia-east1
+      SERVICE_NAME: skyshun-website
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Authenticate to Google Cloud (Workload Identity Federation)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WIF_PROVIDER }}
+          service_account: ${{ secrets.GCP_SA_EMAIL }}
+
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Deploy container to Google Cloud Run
+        run: |
+          gcloud run deploy "${SERVICE_NAME}" \
+            --source . \
+            --region "${GCP_REGION}" \
+            --allow-unauthenticated \
+            --port 8080 \
+            --cpu 1 \
+            --memory 256Mi \
+            --min-instances 0 \
+            --max-instances 3 \
+            --concurrency 80 \
+            --timeout 60 \
+            --set-env-vars "SITE_URL=${{ inputs.site_url }},AI_MODEL=gemini-2.5-flash,AI_API_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai,ASSISTANT_RPM_LIMIT=10"
