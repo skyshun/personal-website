@@ -2,7 +2,7 @@
 FROM node:22-alpine AS builder
 
 WORKDIR /app
-ARG SITE_URL=https://skyshun.cloud.run
+ARG SITE_URL=https://skyshun-726978830177.asia-east1.run.app
 ENV SITE_URL=${SITE_URL}
 
 COPY package.json ./

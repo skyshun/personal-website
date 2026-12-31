@@ -1,9 +1,9 @@
-# Keep dist/, server/, src/data/, and package.json for Starter Tier --no-build direct upload!
+# Ignore local/dev artifacts while keeping Dockerfile, src/, server/, scripts/, package.json
 .git/
 .github/
 .gitignore
-.dockerignore
-Dockerfile
+dist/
+node_modules/
 README.md
 docs/
 tests/

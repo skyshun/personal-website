@@ -7,7 +7,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
 const distDir = path.join(rootDir, "dist");
 const assetsSrcDir = path.join(rootDir, "src", "assets");
-const siteUrl = (process.env.SITE_URL || "https://skyshun.cloud.run").replace(/\/+$/, "");
+const siteUrl = (process.env.SITE_URL || "https://skyshun-726978830177.asia-east1.run.app").replace(/\/+$/, "");
 
 function esc(value) {
   return String(value)
