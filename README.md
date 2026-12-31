@@ -57,3 +57,14 @@ gcloud run deploy skyshun-website \
 ├── Dockerfile                 # Google Cloud Run 多阶段极简生产镜像
 └── .github/workflows/         # CI 验证与 Cloud Run 部署流水线
 ```
+
+
+🎉 部署成功！你的个人官网已正式上线 Google Cloud Run：
+
+  公网访问地址
+
+  • 中文首页：https://skyshun-726978830177.asia-east1.run.app/
+  • 英文首页：https://skyshun-726978830177.asia-east1.run.app/en/
+  • Forma AI 深度页：https://skyshun-726978830177.asia-east1.run.app/projects/forma-ai/
+  • Server Center 深度页：https://skyshun-726978830177.asia-east1.run.app/projects/server-center/
+  • Sitemap（可提交 Google Search Console）：https://skyshun-726978830177.asia-east1.run.app/sitemap.xml
